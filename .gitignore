@@ -1,0 +1,5 @@
+# Ignore WordPress core files
+wordpress/
+.DS_Store
+.vscode/
+*.zip
