@@ -42,8 +42,8 @@ class Settings_Page {
             self::MENU_CAPABILITY,
             self::PAGE_SLUG,
             array( $this, 'render_page' ),
-            'dashicons-welcome-widgets-menus',
-            58
+            'dashicons-admin-home',
+            26
         );
 
         $hooks[] = add_submenu_page(
